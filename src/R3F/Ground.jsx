@@ -24,7 +24,7 @@ const Ground = () => {
   return (
       <mesh castShadow receiveShadow position={[0,-2,0]} rotation={[-Math.PI/2,0,0]} >
             <planeGeometry  args={[50,50]} />
-            <MeshReflectorMaterial
+            {/* <MeshReflectorMaterial
                 envMapIntensity={0}
                 dithering={0}
                 color={[.015,.015,.015]}
@@ -43,7 +43,8 @@ const Ground = () => {
                 reflectorOffset={.2}
                 normalMap={NormalMap}
                 roughnessMap={RoughnessMap}
-            />
+            /> */}
+            <meshStandardMaterial />
         </mesh>
   )
 }

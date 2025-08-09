@@ -1,6 +1,8 @@
 import { MeshReflectorMaterial } from "@react-three/drei";
 import React from "react";
 import Ground from "./Ground";
+import Truck from "./Vehicles/Truck";
+import Mazda from "./Vehicles/Mazda";
 
 const Env = () => {
   return (
@@ -26,12 +28,16 @@ const Env = () => {
         castShadow
     />
     <spotLight
-        intensity={2}
+        intensity={10}
         color={[1,1,1]}
         angle={1.5}
         position={[0,5,0]}
         castShadow
     />
+
+    {/* <Truck /> */}
+
+    <Mazda />
 
     <Ground />
 
